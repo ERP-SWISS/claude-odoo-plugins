@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "odoo-modules-reference",
+  "displayName": "Odoo 19 Module & Field Reference",
+  "version": "1.0.0",
+  "description": "Offline, searchable index of Odoo 19 modules, the models they own, and the writable fields of common models — for finding which module defines a model and building create/write payloads without live introspection.",
+  "author": {
+    "name": "ERPSwiss",
+    "email": "chatgpt@erpswiss.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "odoo",
+    "odoo19",
+    "erp",
+    "models",
+    "fields",
+    "reference",
+    "xml-rpc",
+    "mcp"
+  ]
+}
