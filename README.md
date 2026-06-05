@@ -4,12 +4,6 @@
 A Claude Code **plugin marketplace** for building and operating Odoo 19 custom
 modules. Add it once and your whole team gets the same Odoo tooling.
 
-## Add the marketplace
-
-```
-/plugin marketplace add ERP-SWISS/claude-odoo-plugins
-```
-
 ## Install a plugin
 
 ```
