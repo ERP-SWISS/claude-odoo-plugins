@@ -1,18 +1,22 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
-  "version": 1,
-  "marketplace": {
-    "name": "erpswiss-odoo",
+  "name": "erpswiss-odoo",
+  "owner": {
+    "name": "ERPSwiss",
+    "email": "chatgpt@erpswiss.com"
+  },
+  "metadata": {
     "displayName": "ERPSwiss Odoo Tooling",
     "description": "Plugins for building and operating Odoo 19 custom modules with Claude Code.",
-    "plugins": [
-      {
-        "name": "odoo-modules-reference",
-        "displayName": "Odoo 19 Module & Field Reference",
-        "description": "Offline index of Odoo 19 modules, their models, and writable fields for building create/write payloads.",
-        "version": "1.0.0",
-        "source": "./plugins/odoo-modules-reference"
-      }
-    ]
-  }
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "odoo-modules-reference",
+      "displayName": "Odoo 19 Module & Field Reference",
+      "description": "Offline index of Odoo 19 modules, their models, and writable fields for building create/write payloads.",
+      "version": "1.0.0",
+      "source": "./plugins/odoo-modules-reference"
+    }
+  ]
 }
